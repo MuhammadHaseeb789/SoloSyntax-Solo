@@ -1,0 +1,27 @@
+# dependencies & builds
+node_modules/
+dist/
+.vercel/
+.netlify/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# secrets - NEVER commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# trustme lock artefacts (organizer tool)
+*.trustme
