@@ -8,8 +8,8 @@
 |---|---|
 | **Team** | `<SoloSyntax>` (repo: `<SoloSyntax>-<Solo>`) |
 | **Format** | `<Solo>` |
-| **Live staging** | `<https://your-app.vercel.app>` |
-| **Architecture view** | `<https://your-app.vercel.app/architecture>` (public, no login) |
+| **Live staging** | `<https://solosyntax-solo.vercel.app/>` |
+| **Architecture view** | `<https://solosyntax-solo.vercel.app/architecture>` (public, no login) |
 | **Freemium stack** | React + Vite on **Vercel** (Hobby) · **Supabase** (Postgres + RLS, Auth, Storage) · Vercel Functions for `/api` |
 
 ---
